@@ -2,13 +2,33 @@
 export const content = {
   en: {
     meta: { lang: 'en', title: 'adalace — Software, finely woven' },
-    nav: { products: 'Products', work: 'Work', process: 'Process', team: 'Team', faq: 'FAQ', cta: 'Talk to us', menu: 'Menu' },
+    nav: { products: 'Products', services: 'Services', work: 'Work', process: 'Process', team: 'Team', faq: 'FAQ', cta: 'Talk to us', menu: 'Menu' },
     hero: {
       line1: 'Software,', line2: 'finely woven.',
       text: 'adalace designs, builds and runs the digital products that growing companies depend on. One accountable team, from the first call to launch day and beyond.',
       primary: 'Start a project', secondary: 'See what we build',
     },
-    trusted: 'Trusted by teams that can’t afford downtime',
+    showcase: {
+      title: 'Our products',
+      text: 'Software we design, build and support ourselves, already used by real businesses.',
+      cta: 'Ask for a demo',
+      items: {
+        mood: {
+          kind: 'Modular ERP',
+          tagline: 'The day-to-day of your business, in one place.',
+          text: 'A modular ERP for businesses of any kind. Start with what you need and add modules as you grow.',
+          features: ['Inventory, products and sales in one place', 'ARCA invoicing integrated', 'Users, roles and permissions', 'Statistics, balances and services modules', 'Support by email and WhatsApp'],
+          shots: ['Products', 'Sales', 'Stock', 'Modules'],
+        },
+        appvet: {
+          kind: 'Veterinary management',
+          tagline: 'Your clinic, organized.',
+          text: 'Manage patients, appointments and your team from a single place. Built for vets, not for system administrators.',
+          features: ['Pet records and clinical history', 'Appointment calendar', 'Vaccination records with PDF certificates', 'Supplies inventory'],
+          shots: ['Overview', 'Appointments', 'Vaccines', 'Clinical history'],
+        },
+      },
+    },
     products: {
       title: 'What we build for you',
       text: 'From the first prototype to the 3 a.m. alert, one team owns the whole stack.',
@@ -36,7 +56,7 @@ export const content = {
         { tag: 'Food · Automation', metric: '30 h/wk', title: 'Manual work removed', text: 'Automated purchasing and stock workflows across suppliers and warehouses.' },
       ],
     },
-    stack: { title: 'Our stack', text: 'Proven tools, chosen for reliability and speed of delivery.' },
+    stack: { title: 'Our stack', text: 'Enterprise-grade, proven technology, chosen for reliability, security and long-term maintainability.', categories: { backend: 'Custom software & APIs', frontend: 'Web & mobile', data: 'Data & analytics', infra: 'Cloud & DevOps', security: 'Security & support', ai: 'AI & automation' } },
     process: {
       title: 'How we work',
       text: 'Short cycles, honest estimates and working software every week.',
@@ -53,12 +73,12 @@ export const content = {
       { text: 'Clear communication, honest estimates and software that simply works.', author: 'Tomas Rivas, CTO · Helix Bank' },
     ],
     team: {
-      title: 'Leadership',
-      text: 'Engineers, designers and strategists working as one team to build products that last.',
+      title: 'The people behind adalace',
+      text: 'Engineers working across software, infrastructure and security to build, run and support every product.',
       members: {
-        david: { role: 'Co-Founder & Chief Technology Officer', bio: 'Sets the technical vision, architects the systems and keeps everything running in production.' },
-        leon: { role: 'Co-Founder & Chief Experience Officer', bio: 'Leads product and frontend, shaping interfaces that feel effortless and look unforgettable.' },
-        agustin: { role: 'Co-Founder & Chief Revenue Officer', bio: 'Turns ambitious ideas into partnerships and makes sure every client gets the outcome they were promised.' },
+        david: { role: 'Software Engineering, Infrastructure & Security', bio: 'Sets the technical vision, architects the systems and keeps everything running in production.' },
+        leon: { role: 'Software Engineering & Product Experience', bio: 'Leads product and frontend, shaping interfaces that feel effortless and look unforgettable.' },
+        agustin: { role: 'Business Development & Client Relations', bio: 'Turns ambitious ideas into partnerships and makes sure every client gets the outcome they were promised.' },
       },
     },
     faq: {
@@ -85,13 +105,33 @@ export const content = {
 
   es: {
     meta: { lang: 'es', title: 'adalace — Software, tejido con precisión' },
-    nav: { products: 'Productos', work: 'Casos', process: 'Proceso', team: 'Equipo', faq: 'Preguntas', cta: 'Hablemos', menu: 'Menú' },
+    nav: { products: 'Productos', services: 'Servicios', work: 'Casos', process: 'Proceso', team: 'Equipo', faq: 'Preguntas', cta: 'Hablemos', menu: 'Menú' },
     hero: {
       line1: 'Software,', line2: 'tejido fino.',
       text: 'adalace diseña, construye y opera los productos digitales de los que dependen las empresas en crecimiento. Un equipo responsable, desde la primera llamada hasta el lanzamiento y más allá.',
       primary: 'Empezar un proyecto', secondary: 'Ver qué construimos',
     },
-    trusted: 'Elegidos por equipos que no pueden permitirse una caída',
+    showcase: {
+      title: 'Nuestros productos',
+      text: 'Software que diseñamos, construimos y soportamos nosotros mismos, y que ya usan negocios reales.',
+      cta: 'Pedí una demo',
+      items: {
+        mood: {
+          kind: 'ERP modular',
+          tagline: 'El día a día del local, en un solo lugar.',
+          text: 'Un ERP modular para negocios de todo tipo. Empezás con lo que necesitás y sumás módulos a medida que crecés.',
+          features: ['Inventario, productos y ventas en un solo lugar', 'Facturación ARCA integrada', 'Usuarios, roles y permisos', 'Módulos de estadísticas, balances y servicios', 'Soporte por email y WhatsApp'],
+          shots: ['Productos', 'Ventas', 'Stock', 'Módulos'],
+        },
+        appvet: {
+          kind: 'Gestión veterinaria',
+          tagline: 'Tu clínica, organizada.',
+          text: 'Gestioná pacientes, turnos y tu equipo desde un solo lugar. Pensado para veterinarios, no para administradores de sistemas.',
+          features: ['Fichas de mascotas e historial clínico', 'Calendario de turnos', 'Registro de vacunas con certificados en PDF', 'Inventario de insumos'],
+          shots: ['Inicio', 'Turnos', 'Vacunas', 'Historial clínico'],
+        },
+      },
+    },
     products: {
       title: 'Lo que construimos para vos',
       text: 'Desde el primer prototipo hasta la alerta de las 3 a. m., un solo equipo se hace cargo de todo.',
@@ -119,7 +159,7 @@ export const content = {
         { tag: 'Alimentos · Automatización', metric: '30 h/sem', title: 'Trabajo manual eliminado', text: 'Flujos automáticos de compras y stock entre proveedores y depósitos.' },
       ],
     },
-    stack: { title: 'Nuestro stack', text: 'Herramientas probadas, elegidas por su confiabilidad y velocidad de entrega.' },
+    stack: { title: 'Nuestro stack', text: 'Tecnología empresarial probada, elegida por su confiabilidad, seguridad y facilidad de mantenimiento a largo plazo.', categories: { backend: 'Software a medida y APIs', frontend: 'Web y móvil', data: 'Datos y analítica', infra: 'Cloud y DevOps', security: 'Seguridad y soporte', ai: 'IA y automatización' } },
     process: {
       title: 'Cómo trabajamos',
       text: 'Ciclos cortos, estimaciones honestas y software funcionando cada semana.',
@@ -135,12 +175,12 @@ export const content = {
       { text: 'Comunicación clara, estimaciones honestas y software que simplemente funciona.', author: 'Tomas Rivas, CTO · Helix Bank' },
     ],
     team: {
-      title: 'Liderazgo',
-      text: 'Ingenieros, diseñadores y estrategas trabajando como un solo equipo para crear productos que perduran.',
+      title: 'Las personas detrás de adalace',
+      text: 'Ingenieros que trabajan en software, infraestructura y seguridad para construir, operar y soportar cada producto.',
       members: {
-        david: { role: 'Co-Founder y Chief Technology Officer', bio: 'Define la visión técnica, diseña la arquitectura y mantiene todo funcionando en producción.' },
-        leon: { role: 'Co-Founder y Chief Experience Officer', bio: 'Lidera producto y frontend, creando interfaces que se sienten simples y no se olvidan.' },
-        agustin: { role: 'Co-Founder y Chief Revenue Officer', bio: 'Convierte ideas ambiciosas en alianzas y se asegura de que cada cliente logre el resultado prometido.' },
+        david: { role: 'Ingeniería de software, infraestructura y seguridad', bio: 'Define la visión técnica, diseña la arquitectura y mantiene todo funcionando en producción.' },
+        leon: { role: 'Ingeniería de software y experiencia en producto', bio: 'Lidera producto y frontend, creando interfaces que se sienten simples y no se olvidan.' },
+        agustin: { role: 'Desarrollo de negocios y relación con clientes', bio: 'Convierte ideas ambiciosas en alianzas y se asegura de que cada cliente logre el resultado prometido.' },
       },
     },
     faq: {

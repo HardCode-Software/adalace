@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 export default function Nav({ t, lang, setLang, theme, toggleTheme }) {
   const [open, setOpen] = useState(false)
-  const links = ['products', 'work', 'process', 'team', 'faq']
+  const links = ['products', 'services', 'work', 'process', 'team', 'faq']
   const other = lang === 'en' ? 'es' : 'en'
 
   return (

@@ -3,7 +3,7 @@ import { content } from './data/content.js'
 import { usePersistentState } from './hooks/usePersistentState.js'
 import Nav from './components/Nav.jsx'
 import Hero from './components/Hero.jsx'
-import Clients from './components/Clients.jsx'
+import ProductShowcase from './components/ProductShowcase.jsx'
 import Products from './components/Products.jsx'
 import Stats from './components/Stats.jsx'
 import Work from './components/Work.jsx'
@@ -38,8 +38,8 @@ export default function App() {
         <Nav t={t} lang={lang} setLang={setLang} theme={theme} toggleTheme={() => setTheme(theme === 'dark' ? 'light' : 'dark')} />
         <Hero t={t} />
       </div>
-      <Clients title={t.trusted} />
       <main className="wrap">
+        <ProductShowcase data={t.showcase} />
         <Products data={t.products} />
         <Stats items={t.stats} />
         <Work data={t.work} />
