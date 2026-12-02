@@ -67,10 +67,9 @@ export const content = {
         { title: 'Run', text: 'Monitoring, scaling and improvement long after launch day.' },
       ],
     },
-    // TODO: replace with real testimonials.
     quotes: [
-      { text: 'They shipped in weeks what we had been planning for a year, and it has not gone down once.', author: 'Maria Fernandez, COO · Andes Logistics' },
-      { text: 'Clear communication, honest estimates and software that simply works.', author: 'Tomas Rivas, CTO · Helix Bank' },
+      { text: 'We used to track stock in spreadsheets and the numbers never matched. Now everything is in one place, and when we have a question we call and someone picks up.', author: 'Mario Perneta, CEO · Logistagro, Córdoba' },
+      { text: 'Appointments and vaccinations stopped being a mess. Certificates take a minute, and pet owners notice.', author: 'Catalina Duran, Vet clinic owner · PetCare center, Argentina' },
     ],
     team: {
       title: 'The people behind adalace',
@@ -171,8 +170,8 @@ export const content = {
       ],
     },
     quotes: [
-      { text: 'Entregaron en semanas lo que veníamos planeando hace un año, y nunca se cayó.', author: 'Maria Fernandez, COO · Andes Logistics' },
-      { text: 'Comunicación clara, estimaciones honestas y software que simplemente funciona.', author: 'Tomas Rivas, CTO · Helix Bank' },
+      { text: 'Antes llevábamos el stock en planillas y siempre había diferencias. Ahora está todo en un solo lugar, y cuando tenemos una duda llamamos y nos atienden.', author: 'Mario Perneta, CEO · Logistagro, Córdoba' },
+      { text: 'Los turnos y las vacunas dejaron de ser un desorden. Los certificados salen en un minuto y los dueños de las mascotas lo notan.', author: 'Catalina Duran, Empresaria · PetCare center, Argentina' },
     ],
     team: {
       title: 'Las personas detrás de adalace',
@@ -190,7 +189,6 @@ export const content = {
         { q: '¿Cómo empieza un proyecto?', a: 'Con una llamada de diagnóstico sin costo. Entendemos tus objetivos, definimos el alcance y enviamos una propuesta clara con plazos y costos en pocos días.' },
         { q: '¿Cómo cobran?', a: 'Precio cerrado para proyectos bien definidos, o una tarifa mensual para un equipo dedicado. Siempre acordamos el modelo de antemano.' },
         { q: '¿Cuánto tarda una primera versión?', a: 'La mayoría de las primeras versiones salen entre cuatro y ocho semanas, según el alcance. Ves software funcionando cada semana.' },
-        { q: '¿De quién es el código?', a: 'Tuyo. Todo lo que construimos es tuyo, documentado y entregado en tus propios repositorios y cuentas de nube.' },
         { q: '¿Dan soporte después del lanzamiento?', a: 'Sí. Ofrecemos monitoreo, actualizaciones de seguridad y mejora continua con un plan mensual.' },
       ],
     },
