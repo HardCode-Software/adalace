@@ -204,3 +204,5 @@ footer a { text-decoration: none; margin-left: 18px; } footer a:hover { color: v
 .stackcard { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
 .stackcard h3 { font-size: 15px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); margin-bottom: 18px; }
 @media (max-width: 700px) { .stackgrid { grid-template-columns: 1fr; } }
+
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }

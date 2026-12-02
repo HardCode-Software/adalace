@@ -11,10 +11,10 @@ export default function Contact({ t }) {
     const form = e.currentTarget
     setStatus('sending')
     try {
-      const res = await fetch(`https://formspree.io/f/${config.formspreeId}`, {
+      const res = await fetch('/api/contact', {
         method: 'POST',
-        headers: { Accept: 'application/json' },
-        body: new FormData(form),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
       })
       if (!res.ok) throw new Error(res.statusText)
       form.reset()
@@ -30,6 +30,7 @@ export default function Contact({ t }) {
         <h2>{c.title}</h2>
         <p>{c.text}</p>
         <form onSubmit={handleSubmit}>
+          <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hp" />
           <input name="name" placeholder={c.name} aria-label={c.name} required />
           <input name="email" type="email" placeholder={c.email} aria-label={c.email} required />
           <textarea name="message" rows={4} placeholder={c.message} aria-label={c.message} required />
