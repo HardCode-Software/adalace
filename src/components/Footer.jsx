@@ -7,6 +7,7 @@ export default function Footer({ t }) {
       <span>
         {t.footer.made}
         <a href={config.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="/privacy">{t.meta.lang === 'es' ? 'Privacidad' : 'Privacy'}</a>
       </span>
     </footer>
   )
