@@ -146,6 +146,7 @@ footer a { text-decoration: none; margin-left: 18px; } footer a:hover { color: v
 
 /* ---------- Privacy policy ---------- */
 .privacy-top { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+.terms-top-links { display: flex; justify-content: flex-end; align-items: center; flex-wrap: wrap; gap: 20px; }
 .privacy-home { color: var(--mute); font-weight: 600; text-decoration: none; }
 .privacy-home:hover { color: var(--ink); }
 .privacy-page { padding-top: 40px; }
@@ -196,6 +197,7 @@ footer a { text-decoration: none; margin-left: 18px; } footer a:hover { color: v
   .card { gap: 16px; padding: 16px; align-items: flex-start; }
   .card h3 { font-size: 21px; } .card em { font-size: 13.5px; } .card p { font-size: 14.5px; }
   .privacy-top { align-items: flex-start; gap: 16px; }
+  .terms-top-links { gap: 8px 14px; }
   .privacy-home { font-size: 14px; text-align: right; }
   .privacy-heading { padding: 26px 0 48px; }
 }

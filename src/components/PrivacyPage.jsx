@@ -17,7 +17,7 @@ const sections = [
     title: '2. Responsable del tratamiento',
     paragraphs: [
       'El responsable del tratamiento se identifica públicamente como Adalace, denominación de la plataforma.',
-      'La operación se realiza de forma remota desde Argentina. A la fecha no se ha informado una razón social ni un domicilio legal del responsable.',
+      'Adalace es una denominación comercial y actualmente no existe una razón social constituida. La operación se realiza de forma remota desde Argentina; no se ha informado un CUIT ni un domicilio legal del responsable.',
     ],
   },
   {
