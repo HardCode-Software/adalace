@@ -4,9 +4,12 @@ import App from './App.jsx'
 import PrivacyPage from './components/PrivacyPage.jsx'
 import TermsPage from './components/TermsPage.jsx'
 import './styles.css'
+import { initializeAnalytics } from "./lib/analytics";
 
 const route = window.location.pathname.replace(/\/+$/, '')
 const Page = route === '/privacy' ? PrivacyPage : route === '/terms' ? TermsPage : App
+
+initializeAnalytics();
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
