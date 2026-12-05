@@ -30,6 +30,13 @@ export default function App() {
   useEffect(() => {
     document.documentElement.lang = t.meta.lang
     document.title = t.meta.title
+    document.querySelector('meta[name="description"]').setAttribute('content', t.meta.description)
+    document.querySelector('meta[property="og:title"]').setAttribute('content', t.meta.title)
+    document.querySelector('meta[property="og:description"]').setAttribute('content', t.meta.description)
+    document.querySelector('meta[property="og:image:alt"]').setAttribute('content', t.meta.imageAlt)
+    document.querySelector('meta[name="twitter:title"]').setAttribute('content', t.meta.title)
+    document.querySelector('meta[name="twitter:description"]').setAttribute('content', t.meta.description)
+    document.querySelector('meta[name="twitter:image:alt"]').setAttribute('content', t.meta.imageAlt)
   }, [t])
 
   return (

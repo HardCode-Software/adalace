@@ -1,7 +1,12 @@
 // All user-facing copy, in English and Spanish. Same keys in both languages.
 export const content = {
   en: {
-    meta: { lang: 'en', title: 'adalace — Software, finely woven' },
+    meta: {
+      lang: 'en',
+      title: 'Adalace | Custom Software, Cloud & AI Automation',
+      description: 'adalace designs, builds and runs custom software, cloud infrastructure and AI automation for growing companies.',
+      imageAlt: 'Adalace wordmark with flowing indigo and violet woven lines on a dark background.',
+    },
     nav: { products: 'Products', services: 'Services', work: 'Work', process: 'Process', team: 'Team', faq: 'FAQ', cta: 'Talk to us', menu: 'Menu' },
     hero: {
       line1: 'Software,', line2: 'finely woven.',
@@ -103,7 +108,12 @@ export const content = {
   },
 
   es: {
-    meta: { lang: 'es', title: 'adalace — Software, tejido con precisión' },
+    meta: {
+      lang: 'es',
+      title: 'Adalace | Software a medida, cloud e inteligencia artificial',
+      description: 'Adalace diseña, desarrolla y opera software a medida, infraestructura cloud y automatización con inteligencia artificial para empresas en crecimiento.',
+      imageAlt: 'Logotipo de Adalace y líneas entrelazadas índigo y violetas sobre un fondo oscuro.',
+    },
     nav: { products: 'Productos', services: 'Servicios', work: 'Casos', process: 'Proceso', team: 'Equipo', faq: 'Preguntas', cta: 'Hablemos', menu: 'Menú' },
     hero: {
       line1: 'Software,', line2: 'tejido fino.',
