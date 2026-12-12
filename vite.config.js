@@ -11,6 +11,7 @@ export default defineConfig({
         main: 'index.html',
         privacy: 'privacy/index.html',
         terms: 'terms/index.html',
+        team: 'team/index.html',
       },
     },
   },

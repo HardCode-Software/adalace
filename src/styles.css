@@ -63,7 +63,7 @@ nav ul a:hover { color: var(--ink); }
 
 /* ---------- Section headings ---------- */
 .head { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: end; margin-bottom: 56px; }
-.head h2 { font-size: clamp(36px, 5.4vw, 64px); font-weight: 800; }
+.head h1, .head h2 { font-size: clamp(36px, 5.4vw, 64px); font-weight: 800; }
 .head p { color: var(--mute); margin: 0; max-width: 44ch; }
 
 /* ---------- Products ---------- */
@@ -226,15 +226,29 @@ footer a { text-decoration: none; margin-left: 18px; } footer a:hover { color: v
 .bar { display: flex; align-items: center; gap: 7px; padding: 12px 16px; border-bottom: 1px solid var(--line); font-size: 13px; color: var(--mute); }
 .bar i { width: 11px; height: 11px; border-radius: 50%; background: var(--line); }
 .bar span { margin-left: 10px; font-weight: 600; }
-.frame img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top left; }
+.frame-image-button { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.frame-image-button:focus-visible, .shot-zoom:focus-visible, .shot-lightbox-close:focus-visible { outline: 3px solid var(--acc); outline-offset: 3px; }
+.frame img { display: block; width: 100%; height: auto; }
+.shot-zoom { margin-top: 12px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font: 600 13px var(--f-b); cursor: pointer; transition: border-color .2s, color .2s; }
+.shot-zoom:hover { border-color: var(--acc); color: var(--acc); }
 .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .tabs button { background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 9px 18px; font: 600 14.5px var(--f-b); cursor: pointer; transition: border-color .2s, background .2s; }
 .tabs button:hover { border-color: var(--acc); }
 .tabs button.on { background: var(--acc); color: var(--acc-ink); border-color: var(--acc); }
+.shot-lightbox { position: fixed; z-index: 1000; inset: 0; box-sizing: border-box; display: grid; place-items: center; padding: 64px 24px 24px; overflow: auto; background: rgb(10 13 22 / 94%); }
+.shot-lightbox img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100vh - 96px); object-fit: contain; border-radius: 10px; box-shadow: 0 24px 80px rgb(0 0 0 / 35%); }
+.shot-lightbox.full-size { place-items: start; }
+.shot-lightbox.full-size img { max-width: none; max-height: none; }
+.shot-lightbox-size { position: fixed; top: 16px; right: 76px; min-height: 44px; padding: 0 14px; border: 1px solid rgb(255 255 255 / 35%); border-radius: 999px; background: rgb(255 255 255 / 12%); color: white; font: 600 13px var(--f-b); cursor: pointer; }
+.shot-lightbox-close { position: fixed; top: 16px; right: 20px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid rgb(255 255 255 / 35%); border-radius: 50%; background: rgb(255 255 255 / 12%); color: white; font: 32px/1 var(--f-b); cursor: pointer; }
 @media (max-width: 900px) {
   .pshow { grid-template-columns: 1fr; gap: 32px; }
   .pshow.flip .ptext { order: 0; }
   .showcase { gap: 80px; }
+  .tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
+  .tabs button { flex: 0 0 auto; scroll-snap-align: start; }
+  .shot-lightbox { padding: 64px 12px 12px; }
+  .shot-lightbox img { max-height: calc(100vh - 88px); }
 }
 
 /* ---------- Stack cards ---------- */

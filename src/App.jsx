@@ -10,7 +10,6 @@ import Work from './components/Work.jsx'
 import Stack from './components/Stack.jsx'
 import Process from './components/Process.jsx'
 import Quotes from './components/Quotes.jsx'
-import Team from './components/Team.jsx'
 import Faq from './components/Faq.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
@@ -53,7 +52,6 @@ export default function App() {
         <Stack data={t.stack} />
         <Process data={t.process} />
         <Quotes items={t.quotes} />
-        <Team data={t.team} />
         <Faq data={t.faq} />
         <Contact t={t} />
       </main>

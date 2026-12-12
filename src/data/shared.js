@@ -13,13 +13,18 @@ export const team = [
 import moodProducts from '../assets/products/mood-products.jpg'
 import moodSales from '../assets/products/mood-sales.jpg'
 import moodStock from '../assets/products/mood-stock.jpg'
-import moodModules from '../assets/products/mood-modules.jpg'
+import moodClients from '../assets/products/mood-clients.png'
+import moodSuppliers from '../assets/products/mood-suppliers.png'
+import moodPurchases from '../assets/products/mood-purchases.png'
+import moodFinance from '../assets/products/mood-finance.png'
+import moodImports from '../assets/products/mood-imports.png'
+import moodExports from '../assets/products/mood-exports.png'
 import appvetHome from '../assets/products/appvet-home.jpg'
 import appvetAppointments from '../assets/products/appvet-appointments.jpg'
 import appvetVaccines from '../assets/products/appvet-vaccines.jpg'
 import appvetHistory from '../assets/products/appvet-history.jpg'
 
 export const showcase = [
-  { id: 'mood', name: 'MOOD', shots: [moodProducts, moodSales, moodStock, moodModules] },
+  { id: 'mood', name: 'MOOD', shots: [moodProducts, moodSales, moodStock, moodClients, moodSuppliers, moodPurchases, moodFinance, moodImports, moodExports] },
   { id: 'appvet', name: 'AppVet', shots: [appvetHome, appvetAppointments, appvetVaccines, appvetHistory] },
 ]
