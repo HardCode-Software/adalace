@@ -24,6 +24,7 @@ export const content = {
       items: {
         mood: {
           kind: 'Modular ERP',
+          cta: 'Go to MOOD',
           tagline: 'The day-to-day of your business, in one place.',
           text: 'A modular ERP for businesses of any kind. Start with what you need and add modules as you grow.',
           features: ['Inventory, products and sales in one place', 'ARCA invoicing integrated', 'Users, roles and permissions', 'Statistics, balances and services modules', 'Support by email and WhatsApp', 'Customer and supplier management', 'Purchasing workflows', 'Financial management: cash, accounts and transactions', 'Import and export business data', 'Branches and warehouses'],
@@ -135,6 +136,7 @@ export const content = {
       items: {
         mood: {
           kind: 'ERP modular',
+          cta: 'Ir a MOOD',
           tagline: 'El día a día del local, en un solo lugar.',
           text: 'Un ERP modular para negocios de todo tipo. Empezás con lo que necesitás y sumás módulos a medida que crecés.',
           features: ['Inventario, productos y ventas en un solo lugar', 'Facturación ARCA integrada', 'Usuarios, roles y permisos', 'Módulos de estadísticas, balances y servicios', 'Soporte por email y WhatsApp', 'Gestión de clientes y proveedores', 'Gestión de compras', 'Finanzas: cajas, cuentas y movimientos', 'Importación y exportación de datos', 'Organización por sucursales y depósitos'],

@@ -25,6 +25,6 @@ import appvetVaccines from '../assets/products/appvet-vaccines.jpg'
 import appvetHistory from '../assets/products/appvet-history.jpg'
 
 export const showcase = [
-  { id: 'mood', name: 'MOOD', shots: [moodProducts, moodSales, moodStock, moodClients, moodSuppliers, moodPurchases, moodFinance, moodImports, moodExports] },
+  { id: 'mood', name: 'MOOD', href: 'https://mood.adalace.com.ar', shots: [moodProducts, moodSales, moodStock, moodClients, moodSuppliers, moodPurchases, moodFinance, moodImports, moodExports] },
   { id: 'appvet', name: 'AppVet', shots: [appvetHome, appvetAppointments, appvetVaccines, appvetHistory] },
 ]

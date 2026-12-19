@@ -114,7 +114,7 @@ export default function ProductShowcase({ data }) {
                 <p className="tag">{t.tagline}</p>
                 <p>{t.text}</p>
                 <ul>{t.features.map((f) => <li key={f}>{f}</li>)}</ul>
-                <a className="btn" href="#contact">{data.cta}</a>
+                <a className="btn" href={p.href || '#contact'}>{t.cta || data.cta}</a>
               </div>
               <Shots name={p.name} shots={p.shots} labels={t.shots} zoomLabel={data.zoom} originalSizeLabel={data.originalSize} fitScreenLabel={data.fitScreen} closeLabel={data.close} />
             </Reveal>
